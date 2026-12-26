@@ -1,0 +1,9 @@
+# Tuna, Yogurt, Chili Crisp: A Five-Minute Bowl
+
+[![make.fun · u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700](https://make.fun/badge/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700.svg)](https://make.fun/bounty/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700)
+[![rank](https://make.fun/badge/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700/yeshen18260843523-arch/makefun-one-bowl-protein/rank.svg)](https://make.fun/bounty/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700)
+[![reward](https://make.fun/badge/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700/yeshen18260843523-arch/makefun-one-bowl-protein/reward.svg)](https://make.fun/bounty/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700)
+
+This entry treats the five-minute limit as a design constraint rather than a compromise: nothing cooks except a pouch of microwave rice, while the tuna mixture is mashed cold in the same bowl it will be eaten from. Greek yogurt replaces mayonnaise so the protein stacks from both the fish and the binder, and chili crisp supplies the fat, heat, and crunch that a plain tuna salad usually lacks.
+
+The seasoning is deliberately layered in the order it is tasted — lemon zest and chopped pickles cut through the richness first, then sesame and spring onion finish on top where their aroma survives the warm rice underneath. `main.py` holds the recipe as a single validated line, checks its length and key ingredients, prints it, and writes it to `/output/entry.txt` when that directory is available.
